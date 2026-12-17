@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Riley Spellman portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an aspiring event planner, with an intertwined RS monogram logo. Visitors read an introduction and About section, browse an event photo gallery, see work experience and find contact links. Editorial look in ivory, burgundy and espresso with large portrait photos on boats. Also called a personal brand site or digital portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap">
+<style>
+/* Colours: change them here and the whole site follows */
+:root{color-scheme:light;--ivory:#f6efe4;--burgundy:#5a1322;--espresso:#2c1c17;--taupe:#cdbdab;--quiet:#6f5b4e;--serif:"Bodoni Moda",Didot,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--ivory);color:var(--espresso);font:17px/1.65 Jost,"Century Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:clamp(34px,5vw,52px)}p{margin:0 0 1.1em;max-width:62ch}img{display:block;max-width:100%}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.band{padding:clamp(64px,10vw,136px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.todo{background:#ecd9c4;color:#6b2a12;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.05em .25em}
+.mono{--halo:var(--ivory);fill:currentColor;stroke:var(--halo);stroke-width:2.6;paint-order:stroke;display:block}
+.frame{display:block;width:100%;height:100%;overflow:hidden;background:var(--taupe);position:relative}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}.frame:hover img{transform:scale(1.035)}
+.empty{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;padding:20px;text-align:center;line-height:1.35}
+.empty svg{width:56px;--halo:var(--taupe);color:var(--burgundy);margin-bottom:8px}.empty u{text-underline-offset:4px;font-size:15px}
+@supports (animation-timeline:view()){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}@keyframes rise{from{transform:translateY(24px)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- The RS monogram. Every logo on the page is drawn from this one shape. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="r" d="M6 80 23.6 5H33L15.6 80ZM-4 80V78H26.5V80ZM56 80.5Q51.7 80.5 49.3 78.9Q47 77.3 46 74.6Q45.1 71.8 45 68.5Q44.9 65.1 45 61.5Q45.2 57.9 45 54.5Q44.8 51.1 43.7 48.4Q42.7 45.7 40.1 44.1Q37.6 42.5 33 42.5H21.5V41.4H35Q42.4 41.4 46.6 43.4Q50.8 45.4 52.8 48.7Q54.7 52 55.2 55.9Q55.7 59.8 55.5 63.6Q55.2 67.5 55.2 70.8Q55.1 74.1 56 76.1Q56.8 78 59.5 78Q61.1 78 62.2 77.7Q63.3 77.3 64.4 76.8L65 78.8Q62.3 79.8 60.5 80.2Q58.7 80.5 56 80.5ZM21.5 41.7V40.5H36.1Q40.1 40.5 43.4 39.2Q46.7 37.9 49.1 35.8Q51.6 33.6 53.2 30.8Q54.9 28 55.7 25Q56.5 21.9 56.5 18.9Q56.5 17.1 56.2 15Q55.9 13 54.8 11.1Q53.8 9.2 51.7 8.1Q49.6 7 46 7H12.5V5H46Q52.6 5 57.4 6.4Q62.2 7.9 64.8 11.2Q67.5 14.5 67.5 20Q67.5 26.9 63.8 31.8Q60.2 36.6 53.1 39.2Q46.1 41.7 36.1 41.7Z"/><path id="s" transform="translate(-18 -4)" d="M57.3 107.5Q51.5 107.5 47.4 105.9Q43.4 104.3 40.9 101.4Q38.5 98.6 37.3 94.8Q36.1 91 36 86.5H37.9Q38 90.5 39 94Q40 97.5 42.1 100Q44.3 102.6 47.9 104Q51.5 105.5 56.8 105.5Q62 105.5 66.5 103.5Q71 101.5 73.6 97.8Q76.3 94.2 76.3 89.2Q76.3 84.7 74.7 81.7Q73 78.7 70.3 76.6Q67.6 74.5 64.3 72.9Q61 71.2 57.8 69.6Q54.5 67.9 51.8 65.7Q49.1 63.5 47.5 60.4Q45.8 57.2 45.8 52.5Q45.8 46.8 48.1 42.6Q50.5 38.5 54.1 35.6Q57.8 32.8 61.9 31.4Q66 30 69.5 30Q75.9 30 80.4 32.4Q84.8 34.8 87.1 39.4Q89.5 44 89.5 50.5H87.5Q87.5 44.6 85.5 40.5Q83.6 36.3 79.7 34.2Q75.8 32.1 70 32.1Q66.1 32.1 62.3 33.8Q58.5 35.6 56 38.7Q53.5 41.8 53.5 46Q53.5 50.1 55.2 52.7Q56.9 55.3 59.6 57.1Q62.4 58.9 65.7 60.4Q69 61.9 72.2 63.7Q75.5 65.4 78.2 68Q81 70.5 82.6 74.4Q84.3 78.2 84.3 84Q84.3 89.3 82.2 93.6Q80 97.9 76.2 101Q72.5 104.1 67.6 105.8Q62.8 107.5 57.3 107.5ZM31.1 107 36 86.5H37.9V91.8Q38.4 93.8 39 95.6Q39.5 97.3 40.2 98.9L32.9 107ZM87.5 50.5 88.1 46.2Q87.7 43.8 87 41.8Q86.3 39.7 85.2 37.4L92.2 30H94L89.5 50.5Z"/>
+<clipPath id="k"><path d="M21 37h15v9H21z"/></clipPath><clipPath id="k2"><path d="M19 35h19v13H19z"/></clipPath>
+<symbol id="rs" viewBox="-6 2 82 104"><use href="#r"/><use href="#s"/><g clip-path="url(#k)"><use href="#r"/></g><g clip-path="url(#k2)" stroke="none"><use href="#r"/></g></symbol>
+</defs></svg>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--ivory);padding:8px max(5vw,20px)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .mono{width:36px;height:46px;color:var(--burgundy)}
+nav{display:flex;gap:clamp(12px,3vw,38px)}nav a{font-size:clamp(14px,1.6vw,16px);text-decoration:none;padding:11px 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 1px no-repeat;transition:background-size .4s}
+nav a:hover{background-size:100% 1px}
+.hero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);min-height:min(82vh,800px)}
+.hero>div:first-child{align-self:end;padding:48px 6vw clamp(40px,7vw,96px) max(5vw,20px,calc((100vw - 1240px)/2))}
+.hero h1{font-size:clamp(42px,6.6vw,92px);line-height:1;margin-bottom:26px}
+.hero .role{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,28px);line-height:1.3;margin-bottom:18px}
+.go{display:inline-block;margin-top:10px;padding:13px 26px;border:1px solid var(--burgundy);color:var(--burgundy);text-decoration:none;transition:background .35s,color .35s}.go:hover{background:var(--burgundy);color:var(--ivory)}
+.sig{width:clamp(84px,10vw,132px);aspect-ratio:82/104;color:var(--burgundy);margin:0 0 clamp(28px,5vw,64px) -4px}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 30%}#wide{display:block;width:100%;height:clamp(300px,42vw,680px);object-fit:cover;object-position:50% 70%}[hidden]{display:none!important}
+.art{background:var(--burgundy);color:var(--ivory);overflow:hidden;position:relative;min-height:400px}
+.art .mono{--halo:var(--burgundy);stroke-width:1.5;position:absolute;height:108%;left:50%;top:50%;transform:translate(-46%,-49%)}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.art{order:-1;min-height:0;aspect-ratio:1/1.05}.sig{display:none!important}.hero>div:first-child{padding:36px 20px 56px}}
+</style>
+<header><div class="in"><a href="#top" aria-label="RS, back to top"><svg class="mono" aria-hidden="true"><use href="#rs"/></svg></a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#events">Events</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<section class="hero"><div><svg class="mono sig" aria-hidden="true"><use href="#rs"/></svg><h1 data-t="name"></h1><p class="role" data-t="role"></p><p data-t="intro"></p><a class="go" href="#events">See my event work</a></div>
+<div class="art"><svg class="mono" viewBox="-6 2 82 104" role="img" aria-label="RS monogram"><use href="#rs" x="-6" y="2" width="82" height="104"/></svg><img id="heroPic" alt="" hidden></div></section>
+
+<style>
+#about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,8vw,120px);align-items:start}
+#about .pic{aspect-ratio:4/5}#about h2{margin-bottom:32px}
+#about .words h3{font-size:clamp(23px,2.2vw,28px);font-style:italic;color:var(--burgundy);margin:1.5em 0 .5em}
+#about .words p:first-child{font-family:var(--serif);font-size:clamp(21px,2.3vw,28px);line-height:1.4}
+@media(max-width:640px){#about .in{grid-template-columns:minmax(0,1fr)}#about .pic{margin-right:14vw}}
+</style>
+<section class="band" id="about"><div class="in"><div class="pic rise" id="portrait"></div><div><h2>About me</h2><div class="words" id="aboutText"></div></div></div></section>
+
+<style>
+#events{background:var(--espresso);color:var(--ivory)}
+#events .empty{color:var(--espresso)}
+.ev{margin-top:clamp(36px,6vw,72px)}.ev+.ev{margin-top:clamp(88px,12vw,160px)}
+.ev .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px clamp(32px,8vw,120px);margin-bottom:clamp(32px,5vw,60px)}
+.ev h3{font-size:clamp(30px,4vw,44px);font-style:italic;margin-bottom:14px}
+.rail{--h:clamp(300px,44vw,540px);display:flex;gap:clamp(12px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(-1*max(5vw,20px,(100vw - 1240px)/2))}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{margin:0;flex:none;width:min(84vw,calc(var(--h)*var(--r,1.33)));scroll-snap-align:start}
+.rail .shot{height:var(--h)}figcaption{margin-top:12px;font-size:15px;color:var(--taupe)}
+.step{display:flex;gap:28px;margin-top:20px}.step button{min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.step button:hover{color:var(--taupe)}
+@media(max-width:640px){.ev .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="events"><div class="in"><h2>Event portfolio</h2><div id="evs"></div></div></section>
+
+<style>
+#experience .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px clamp(32px,6vw,90px)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 36px;padding:30px 0;border-top:1px solid var(--taupe)}
+.job:last-child{border-bottom:1px solid var(--taupe)}.job h3{font-size:26px;margin-bottom:8px}.job p{margin:0}.job small{display:block;font-size:15px;color:var(--quiet)}
+@media(max-width:820px){#experience .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.job{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--burgundy);color:var(--ivory)}#contact .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:48px;align-items:end}
+#contact h2{max-width:14ch;margin-bottom:36px}#contact .mono{--halo:var(--burgundy);width:100%;max-width:230px;aspect-ratio:82/104;justify-self:end}
+.link{display:flex;flex-wrap:wrap;gap:4px 24px;padding:14px 0;border-top:1px solid #9b5f68;text-decoration:none;transition:padding .4s}.link b{font-weight:500;width:84px}a.link:hover{padding-left:14px}
+.link span{overflow-wrap:anywhere}footer{background:var(--burgundy);color:#e2cfc4;padding:0 max(5vw,20px) 32px;font-size:15px}
+@media(max-width:640px){#contact .in{grid-template-columns:minmax(0,1fr)}#contact .mono{order:-1;justify-self:start;max-width:110px}}
+dialog{border:0;padding:0;background:none;color:var(--ivory);max-width:94vw;max-height:94vh}dialog::backdrop{background:#1c100df2}dialog img{max-height:82vh;margin:auto}dialog p{margin:10px 0 0}dialog button{min-height:44px;text-decoration:underline;text-underline-offset:5px}
+</style>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><div id="jobs"></div></div></section>
+<img id="wide" alt="" hidden>
+<section class="band" id="contact"><div class="in"><div><h2 data-t="line"></h2><div id="links"></div></div><svg class="mono" aria-hidden="true"><use href="#rs"/></svg></div></section>
+</main>
+<footer><div class="in" data-t="name"></div></footer>
+<dialog id="big" aria-label="Photo"><img alt=""><p></p><button type="button">Close</button></dialog>
+<input type="file" id="pick" accept="image/*" hidden>
+
+<script src="content.js"></script>
+<script>
+{
+const S=window.SITE,$=i=>document.getElementById(i);
+if(!S)$('top').insertAdjacentHTML('afterbegin','<p class="band">The page could not read content.js. Look for a missing comma or backtick near your last change, or check that content.js sits beside index.html.</p>');
+else{
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const isTodo=t=>/^\s*TODO/.test(t||'');
+const T=t=>isTodo(t)?`<span class="todo">${esc(t.replace(/^\s*TODO\s*/,''))}</span>`:esc(t);
+const paras=a=>(a||[]).filter(Boolean).map(t=>t.startsWith('## ')?`<h3>${T(t.slice(3))}</h3>`:`<p>${T(t)}</p>`).join('');
+const frame=(src,note,cls='')=>`<button type="button" class="frame ${cls}" data-note="${esc(note)}"${src?` data-src="${esc(src)}"`:''}><span class="empty"><svg class="mono" viewBox="-6 2 82 104" aria-hidden="true"><use href="#rs" x="-6" y="2" width="82" height="104"/></svg><span>${esc(note)}</span><u>Try a photo here</u></span></button>`;
+const words={...S,line:S.contact.line};
+document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=T(words[e.dataset.t]));
+if(S.name&&!isTodo(S.name))document.title=S.name+' portfolio';
+$('portrait').innerHTML=frame(S.about.photo,S.about.photoNote);
+$('aboutText').innerHTML=paras(S.about.paragraphs);
+$('evs').innerHTML=S.events.map(e=>`<article class="ev"><div class="top"><div><h3>${T(e.title)}</h3><p>${T(e.details)}</p></div><div>${paras(e.story)}</div></div>
+<div class="rail" tabindex="0" role="group" aria-label="${esc(e.title)} photos">${e.photos.map(p=>`<figure>${frame(p.photo,p.note,'shot')}<figcaption>${esc(p.note)}</figcaption></figure>`).join('')}</div>
+<div class="step"><button type="button" data-d="-1">Previous photo</button><button type="button" data-d="1">Next photo</button></div></article>`).join('');
+$('jobs').innerHTML=S.experience.map(j=>`<article class="job"><div><h3>${T(j.title)}</h3><small>${T(j.place)}</small><small>${T(j.dates)}</small></div><p>${T(j.text)}</p></article>`).join('');
+const C=S.contact,row=(n,v,href,show)=>!v?'':isTodo(v)?`<div class="link"><b>${n}</b><span>${T(v)}</span></div>`:`<a class="link" href="${esc(href)}"${/^https?:/.test(href)?' target="_blank" rel="noopener"':''}><b>${n}</b><span>${esc(show)}</span></a>`;
+$('links').innerHTML=row('Email',C.email,'mailto:'+C.email,C.email)+row('LinkedIn',C.linkedin,C.linkedin,'View my profile')+row('Instagram',C.instagram,C.instagram,'@'+String(C.instagram||'').split('/').filter(Boolean).pop())+row('Résumé',C.resume,C.resume,'Read my résumé');
+
+/* Photos: show the file if it exists, otherwise keep the labelled space */
+const put=(f,url)=>{const i=new Image;i.alt=f.dataset.note;i.onload=()=>{f.replaceChildren(i);f.dataset.full=url;f.closest('figure')?.style.setProperty('--r',i.naturalWidth/i.naturalHeight)};i.src=url};
+document.querySelectorAll('.frame').forEach(f=>f.dataset.src&&put(f,f.dataset.src));
+const pic=(e,p)=>{if(p?.photo){e.alt=p.note||'';e.onload=()=>e.hidden=false;e.src=p.photo}};pic($('heroPic'),S.hero);pic($('wide'),S.wide);
+let target;
+const step=(rail,d)=>{const k=[...rail.children],x=rail.scrollLeft,at=k.map(e=>e.offsetLeft-k[0].offsetLeft);
+ const left=d>0?at.find(a=>a>x+8):at.filter(a=>a<x-8).pop();if(left!==undefined)rail.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.addEventListener('click',e=>{
+ const f=e.target.closest('.frame'),s=e.target.closest('[data-d]');
+ if(s)step(s.closest('.ev').querySelector('.rail'),+s.dataset.d);
+ if(f){if(f.dataset.full){const b=$('big');b.querySelector('img').src=f.dataset.full;b.querySelector('img').alt=b.querySelector('p').textContent=f.dataset.note;b.showModal()}else{target=f;$('pick').click()}}
+ if(e.target.closest('#big')&&e.target.tagName!=='IMG')$('big').close();
+});
+document.addEventListener('keydown',e=>{const r=e.target.closest?.('.rail');if(r&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();step(r,e.key==='ArrowRight'?1:-1)}});
+$('pick').addEventListener('change',e=>{const f=e.target.files[0];if(f&&target)put(target,URL.createObjectURL(f));e.target.value=''});
+}}
+</script>
+</body>
+</html>
