@@ -1,27 +1,18 @@
-/* ============================================================
-   EDIT THIS FILE ONLY. It holds every word, link and photo.
-
-   - Keep the backticks ` ` around your text. Apostrophes are fine.
-   - Keep the comma at the end of each line.
-   - Anything starting with TODO shows highlighted on the site.
-     Replace it, or delete it to leave the spot empty.
-   - Photos: put the file in the "photos" folder, then write its
-     path, for example  photo: `photos/headshot.jpg`,
-   ============================================================ */
+/* EDIT THIS FILE ONLY. Keep the backticks around your text
+   and the comma at the end of each line.
+   Photos: upload the file beside index.html, then write its name here. */
 window.SITE = {
 
   name:     `Riley Spellman`,
   role:     `Aspiring Event Planner and Marketing Professional`,
   intro:    `I am passionate about creating memorable experiences, from intimate celebrations to large-scale corporate and community events. You can count on me to bring creativity, attention to detail, and a hands-on approach to every stage of the planning process.`,
 
-  /* Large photos: the homepage, and the wide one above Contact */
-  hero: { photo: `photos/hero.jpg`, note: `Portrait in a red dress aboard a classic wooden boat` },
-  wide: { photo: `photos/wide.jpg`, note: `Laughing through the hatch of a boat on the water` },
+  hero: { photo: `hero.jpg`, note: `Portrait in a red dress aboard a classic wooden boat` },
+  wide: { photo: `wide.jpg`, note: `Laughing through the hatch of a boat on the water` },
 
   about: {
-    photo:      `photos/headshot.jpg`,
+    photo:      `headshot.jpg`,
     photoNote:  `Professional portrait`,
-    /* A line starting with ## becomes a small heading */
     paragraphs: [
       `Originally from West Des Moines, Iowa, I am majoring in Communication Studies at the University of Iowa, with a minor in Business Administration and a certificate in Event Management.`,
       `I have always loved bringing people together and have been drawn to the creativity, organization, and attention to detail that go into creating a memorable event.`,
@@ -33,8 +24,6 @@ window.SITE = {
     ],
   },
 
-  /* TO ADD AN EVENT: copy everything from { to }, including the comma,
-     paste it below the last one, and change the words. */
   events: [
     {
       title:   `Green Bandana Project`,
@@ -47,20 +36,19 @@ window.SITE = {
         `We hosted a three-hour tournament across three courts, promoting men's mental health awareness and connecting participants with campus resources through Tippie Thrive.`,
       ],
       photos: [
-        { photo: `photos/event-1.jpg`, note: `The event team beneath the tournament banner` },
-        { photo: `photos/event-2.jpg`, note: `Wristbands, bandanas and resource cards for guests` },
-        { photo: `photos/event-3.jpg`, note: `Welcoming players at the check-in table` },
-        { photo: `photos/event-4.jpg`, note: `A close game on court` },
-        { photo: `photos/event-5.jpg`, note: `Our referees, whistles at the ready` },
-        { photo: `photos/event-6.jpg`, note: `Buttons, prizes and a thank-you to our donors` },
-        { photo: `photos/event-7.jpg`, note: `The Hawkeyes Support Hawkeyes button` },
-        { photo: `photos/event-8.jpg`, note: `Pizza, cookies and water, ready courtside` },
-        { photo: `photos/event-9.jpg`, note: `Teams gathered on court` },
+        { photo: `event-1.jpg`, note: `The event team beneath the tournament banner` },
+        { photo: `event-2.jpg`, note: `Wristbands, bandanas and resource cards for guests` },
+        { photo: `event-3.jpg`, note: `Welcoming players at the check-in table` },
+        { photo: `event-4.jpg`, note: `A close game on court` },
+        { photo: `event-5.jpg`, note: `Our referees, whistles at the ready` },
+        { photo: `event-6.jpg`, note: `Buttons, prizes and a thank-you to our donors` },
+        { photo: `event-7.jpg`, note: `The Hawkeyes Support Hawkeyes button` },
+        { photo: `event-8.jpg`, note: `Pizza, cookies and water, ready courtside` },
+        { photo: `event-9.jpg`, note: `Teams gathered on court` },
       ],
     },
   ],
 
-  /* Newest first. Copy a { } block to add another job. */
   experience: [
     {
       title: `Host, Server & Event Assistant`,
@@ -77,10 +65,10 @@ window.SITE = {
   ],
 
   contact: {
-    line:     `I would love to hear about your next event.`,
-    email:    `rileyespellman@gmail.com`,
-    linkedin: `https://www.linkedin.com/in/riley-spellman-a1271b351`,
+    line:      `I would love to hear about your next event.`,
+    email:     `rileyespellman@gmail.com`,
+    linkedin:  `https://www.linkedin.com/in/riley-spellman-a1271b351`,
     instagram: `https://www.instagram.com/spellman.riley/`,
-    resume:   ``,   /* Empty hides this row. To add one later: put resume.pdf beside index.html and write `resume.pdf` */
+    resume:    ``,
   },
 };
